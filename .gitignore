@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Generated ground-truth logs (CSI data collection)
+hand_log_*.csv
+
+# OS
+.DS_Store
+Thumbs.db
